@@ -1,0 +1,110 @@
+Lab 1
+	Question 1:
+
+		*assume the customer will pay for the pizza order before delivery
+		*assume there are multiple locations of the restaurant
+
+		1.start
+		2. prompt restaurant location
+		3. store restaurant location -> input1
+		4. prompt for pizza type
+		5. store pizza type -> input2
+		6. prompt for crust type
+		7. store crust type -> input3
+		8. prompt for pizza size
+		9. store pizza size -> input4
+		10. prompt for pizza quantity
+		11. store pizza quantity -> input5
+		12. prompt for extras
+		13. store extras -> input6
+		14. prompt for delivery date
+		15. store delivery date -> input7
+		16. prompt for delivery time
+		17. store delivery time -> input8
+		18. prompt for delivery address
+		19. store delivery address -> input9
+		20. prompt for customer name
+		21. store customer name -> input10
+		22. prompt for customer contact number
+		23. store customer contact number -> input11
+		24. confirm total price -> output1
+		25. prompt for ccn
+		26. store ccn -> input12
+		27. finalize the payment -> output2
+		28. confirm  pizza order details -> output3
+		29. end
+
+	Question 2:
+
+		*assume class is available
+		*assume student will pay for enrollment fees at a later date
+		*assume student has provided personal details
+		*assume multiple locations for course locations
+
+		1. start
+		2. prompt for institution name & location
+		3. store institution name & location -> input1
+		4. prompt semester
+		5. store semester -> input2
+		6. prompt for student ID
+		7. store student ID-> input3
+		8. prompt for student name
+		9. store student name -> input4
+		10. prompt for program code
+		11. store program code -> input5
+		12. prompt program name
+		13. store program name -> input6
+		14. prompt for course code
+		15. store course code -> input7
+		16. prompt course name
+		17. store course name -> input8
+		18. prompt for class group
+		19. store class group -> input9
+		20. confirm student enrolment details -> output
+		21. end
+
+	Question 3:
+
+		*assume borrower has library card
+		*assume borrower has contact information alongside library card in system
+
+		1. start
+		2. prompt book titles
+		3. store book titles -> input1
+		4. prompt book barcodes
+		5. store book barcodes -> input2
+		6. prompt book selection confirmation
+		7. store book selection confirmation -> input3
+		8. prompt library card id
+		9. store library card id -> input4
+		10. prompt library card #
+		11. store library card # -> input5
+		12. prompt book return date confirmation
+		13. store book return date confirmation -> input6
+		14. prompt borrow & library id confirmation
+		15. store borrow & library id confirmation -> input7
+		16. provide book return date and book receipt -> output
+		17. end
+
+	Question 4:
+
+		*assume customer will pay
+		*assume customer may buy tickets for different movies &/or volume of tickets
+
+		1. start
+		2. prompt movie list
+		3. store selection -> input1
+		4. prompt movie availability
+		5. store selected times
+		6. prompt ticket volume selection
+		7. store ticket selection -> input2
+		8. prompt seat selection for corresponding tickets for movies recursively
+		9. store previous output -> input3
+		10. prompt payment information
+		11. store payment information -> input4
+		12. prompt payment confirmation
+		13. store payment confirmation	-> input5
+		14. prompt payment confirmation
+		15. store payment confirmation -> input6
+		16. output ticket codes for ordered tickets -> output
+		17. end
